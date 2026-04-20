@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Linda Maria</title>
+    <link rel="icon" href="assets/LindaMaria-Icon.jpg" type="image/png">
+    <meta name="description" content="Explore nossa coleção de roupas femininas na Linda Maria.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.4/css/all.min.css" integrity="sha512-LmVxAM2m6AV0GF7Ql2g+E4w8QYaR6d+QCYRql7pFh0PLEVQy1a/AL6Qq1CiD6sR5CauRnRpT3rGzg4jv0zT1Qw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Linda Maria</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Produtos -->
+    <section class="produtos">
+        <div class="container">
+            <h2>Nossos Produtos</h2>
+            <div class="filtros">
+                <select id="categoria">
+                    <option value="todos">Todas as Categorias</option>
+                    <option value="vestidos">Vestidos</option>
+                    <option value="blusas">Blusas</option>
+                    <option value="calcas">Calças</option>
+                    <option value="acessorios">Acessórios</option>
+                </select>
+                <select id="preco">
+                    <option value="todos">Todos os Preços</option>
+                    <option value="baixo">Até R$100</option>
+                    <option value="medio">R$100 - R$200</option>
+                    <option value="alto">Acima de R$200</option>
+                </select>
+            </div>
+            <div class="produtos-grid" id="produtos-grid">
+                <div class="produto" data-categoria="vestidos" data-preco="medio">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Vestido Floral">
+                    <h4>Vestido Floral</h4>
+                    <p>R$150,00</p>
+                    <div class="produto-actions">
+                        <a href="https://wa.me/5531995321779?text=Olá%20Linda%20Maria,%20gostaria%20de%20comprar%20o%20Vestido%20Floral!" class="btn-primary" target="_blank">Comprar Agora</a>
+                        <button class="btn-favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="produto" data-categoria="blusas" data-preco="baixo">
+                    <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Blusa Branca">
+                    <h4>Blusa Branca</h4>
+                    <p>R$80,00</p>
+                    <div class="produto-actions">
+                        <a href="https://wa.me/5531995321779?text=Olá%20Linda%20Maria,%20gostaria%20de%20comprar%20a%20Blusa%20Branca!" class="btn-primary" target="_blank">Comprar Agora</a>
+                        <button class="btn-favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="produto" data-categoria="calcas" data-preco="medio">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Calça Jeans">
+                    <h4>Calça Jeans</h4>
+                    <p>R$120,00</p>
+                    <div class="produto-actions">
+                        <a href="https://wa.me/5531995321779?text=Olá%20Linda%20Maria,%20gostaria%20de%20comprar%20a%20Calça%20Jeans!" class="btn-primary" target="_blank">Comprar Agora</a>
+                        <button class="btn-favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="produto" data-categoria="acessorios" data-preco="baixo">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Colar Dourado">
+                    <h4>Colar Dourado</h4>
+                    <p>R$50,00</p>
+                    <div class="produto-actions">
+                        <a href="https://wa.me/5531995321779?text=Olá%20Linda%20Maria,%20gostaria%20de%20comprar%20o%20Colar%20Dourado!" class="btn-primary" target="_blank">Comprar Agora</a>
+                        <button class="btn-favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="produto" data-categoria="vestidos" data-preco="alto">
+                    <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Vestido Preto">
+                    <h4>Vestido Preto</h4>
+                    <p>R$250,00</p>
+                    <div class="produto-actions">
+                        <a href="https://wa.me/5531995321779?text=Olá%20Linda%20Maria,%20gostaria%20de%20comprar%20o%20Vestido%20Preto!" class="btn-primary" target="_blank">Comprar Agora</a>
+                        <button class="btn-favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="produto" data-categoria="blusas" data-preco="medio">
+                    <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Blusa Rosa">
+                    <h4>Blusa Rosa</h4>
+                    <p>R$90,00</p>
+                    <div class="produto-actions">
+                        <a href="https://wa.me/5531995321779?text=Olá%20Linda%20Maria,%20gostaria%20de%20comprar%20a%20Blusa%20Rosa!" class="btn-primary" target="_blank">Comprar Agora</a>
+                        <button class="btn-favorite"><i class="fas fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Linda Maria. Todos os direitos reservados.</p>
+            <div class="social">
+                <a href="https://wa.me/5531995321779" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <a href="https://wa.me/5531995321779?text=Olá%20Linda%20Maria,%20gostaria%20de%20saber%20mais%20sobre%20suas%20roupas!" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
